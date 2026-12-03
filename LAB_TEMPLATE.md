@@ -1,16 +1,16 @@
-# Lab NN: Title
+# Project NN: Title
 
 ## Goal
-What I wanted to do.
+What this tool or lab does, and why it matters for security.
 
 ## Setup
-A picture of the network and the IP addresses used.
+What it runs on (VM, OS, tools) and how to run it.
 
-## Steps
-The main commands I ran.
+## How it works
+The main steps or code, explained briefly.
 
 ## Problems and fixes
 What broke, how I found it, and how I fixed it.
 
 ## Result
-Proof that it works (screenshot or output).
+Proof that it works (screenshot or sample output).

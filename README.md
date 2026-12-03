@@ -1,31 +1,32 @@
 # IT Lab Journal
 
-Hands-on labs in networking, systems, and security. Each lab shows what I built, what went wrong, and how I fixed it.
+Hands-on security projects in Linux, Python, SQL, and cloud. Each project shows what I built, what went wrong, and how I fixed it.
 
 ## What I'm working on
 
-- **Networking** – Cisco routing, switching, and subnetting (CCNA)
-- **Security** – security fundamentals and defense (Security+)
-- **Systems** – Linux, Windows Server, and Active Directory
-- **Scripting** – PowerShell, Bash, and Python
+- **Linux** – auditing, log hunting, hardening, and automation with Bash
+- **Python** – security tools: scanners, log parsers, integrity monitoring
+- **SQL / KQL / SPL** – querying logs to find attacks
+- **Security** – detection and defense labs
+- **Cloud** – secure Azure deployments and CI/CD security
 
-## Progress
+## Projects
 
-| Area | Labs done |
+| Area | Done |
 |---|---|
-| Networking | 0 |
-| Security | 0 |
 | Linux | 0 |
-| Windows / AD | 0 |
-| Scripting | 0 |
+| Python | 0 |
+| SQL / KQL / SPL | 0 |
+| Security | 0 |
+| Cloud | 0 |
 
 ## Where things are
 
 | Folder | What's inside |
 |---|---|
-| `ccna/labs/` | Network labs (Packet Tracer) |
-| `security/` | Security labs |
-| `linux/` | Linux labs |
-| `windows-ad/` | Windows Server and Active Directory labs |
-| `scripts/` | Scripts I wrote |
+| `linux/` | Bash scripts and Linux labs |
+| `python/` | Python security tools |
+| `sql/` | Log queries in SQL, KQL, and SPL |
+| `security/` | Detection and attack/defense labs |
+| `cloud/` | Azure, Terraform, and pipeline projects |
 | `log.md` | Weekly progress |
