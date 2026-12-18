@@ -69,4 +69,4 @@ Restart-Service netlogon
 ![dcdiag showing old shutdown events](screenshots/09-dcdiag-old-shutdown.png)
 
 ## Result
-DC01 is the domain controller and DNS server for **lab.internal**. It answers for the domain, forwards everything else to pfSense, and passes its health checks. Next: create users and groups, then join a Windows 11 client to the domain.
+DC01 is the domain controller and DNS server for **lab.internal**. It answers for the domain, forwards everything else to pfSense, and passes its health checks. Snapshot taken: **AD installed - clean**. Next: create users and groups, then join a Windows 11 client to the domain.
