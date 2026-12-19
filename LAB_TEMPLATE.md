@@ -1,4 +1,5 @@
 # Project NN: Title
+<!-- summary: One professional sentence for the website. -->
 
 ## Goal
 What this tool or lab does, and why it matters for security.

@@ -1,4 +1,5 @@
 # Project 01: Portfolio Site Connected to This Journal
+<!-- summary: Portfolio website that builds its project list from this repository through the GitHub API, with DOMPurify sanitization and a strict Content Security Policy. -->
 
 ## Goal
 Have my website ([neftaligarcialopez.live](https://neftaligarcialopez.live)) show my labs without me editing the site every time. When I add a writeup to this repo, it shows up on the site by itself.

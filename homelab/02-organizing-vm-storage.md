@@ -1,4 +1,5 @@
 # Lab 02: Organizing VM Storage
+<!-- summary: Reorganized VMware virtual machines into a per-VM folder structure with PowerShell, checking for file locks before moving any data. -->
 
 ## Goal
 Give every VM its own folder so the lab stays easy to manage as it grows.

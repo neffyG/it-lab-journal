@@ -1,4 +1,5 @@
 # Lab 03: Domain Controller VM
+<!-- summary: Deployed Windows Server 2025 on an isolated pfSense network with a static IP, UEFI Secure Boot, and a minimal hardware profile. -->
 
 ## Goal
 Build a Windows Server 2025 VM called **DC01** on the isolated lab network, ready to become the domain controller for Active Directory.

@@ -1,4 +1,5 @@
 # Lab 01: Secure Remote Access
+<!-- summary: Remote access to the lab host over Tailscale and RustDesk, secured with an IP allowlist and two-factor authentication, with no ports exposed to the internet. -->
 
 ## Goal
 Control my lab PC from my MacBook, from anywhere, without opening any ports to the internet.

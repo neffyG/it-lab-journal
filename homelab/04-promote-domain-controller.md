@@ -1,4 +1,5 @@
 # Lab 04: Promoting DC01 to a Domain Controller
+<!-- summary: Promoted DC01 to domain controller for a new Active Directory forest (lab.internal), set up integrated DNS with forwarding, and resolved time sync and DNS registration issues. -->
 
 ## Goal
 Turn DC01 into the domain controller for a new Active Directory domain, **lab.internal**, and make it the DNS server for the lab.
